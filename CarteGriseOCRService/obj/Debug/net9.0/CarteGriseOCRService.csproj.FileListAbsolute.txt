@@ -1,0 +1,82 @@
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.staticwebassets.endpoints.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.exe
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.deps.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.runtimeconfig.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.pdb
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.csproj.AssemblyReference.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.AssemblyInfoInputs.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.AssemblyInfo.cs
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.csproj.CoreCompileInputs.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\scopedcss\bundle\CarteGriseOCRService.styles.css
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGri.77038C8B.Up2Date
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\refint\CarteGriseOCRService.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.pdb
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.genruntimeconfig.cache
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\ref\CarteGriseOCRService.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\source\repos\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.csproj.AssemblyReference.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\refint\CarteGriseOCRService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.staticwebassets.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\x86\leptonica-1.82.0.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\x86\tesseract50.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\x64\leptonica-1.82.0.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\x64\tesseract50.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.exe
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.runtimeconfig.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\CarteGriseOCRService.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Tesseract.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\scopedcss\bundle\CarteGriseOCRService.styles.css
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGri.77038C8B.Up2Date
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\CarteGriseOCRService.genruntimeconfig.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\obj\Debug\net9.0\ref\CarteGriseOCRService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Azure.AI.Vision.ImageAnalysis.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\CarteGriseOCRService\CarteGriseOCRService\bin\Debug\net9.0\System.Memory.Data.dll

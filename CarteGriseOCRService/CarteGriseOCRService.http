@@ -1,0 +1,6 @@
+@CarteGriseOCRService_HostAddress = http://localhost:5177
+
+GET {{CarteGriseOCRService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

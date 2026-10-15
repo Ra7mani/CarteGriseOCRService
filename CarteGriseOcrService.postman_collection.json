@@ -1,0 +1,73 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "CarteGrise OCR Service",
+    "description": "Postman collection for the CarteGrise OCR Service API.\n\nEndpoint: POST /api/cartegrise/extract\n\nReplace the 'file' field value with the path to your carte grise image before sending.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Extract carte grise data",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/carte_grise.jpg",
+              "description": "JPEG, PNG or BMP image of the carte grise (max 10 MB)"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cartegrise/extract",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cartegrise", "extract"]
+        },
+        "description": "Uploads a carte grise image and returns structured OCR data.\n\n**Accepted content types:** image/jpeg, image/png, image/bmp\n**Maximum file size:** 10 MB\n\n**Response fields:**\n- `data` — structured CarteGriseDto\n- `rawText` — raw text from the OCR engine\n- `processingTimeMs` — wall-clock time in milliseconds"
+      },
+      "response": [
+        {
+          "name": "200 — Successful extraction",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "/path/to/carte_grise.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cartegrise/extract",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "cartegrise", "extract"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            { "key": "Content-Type", "value": "application/json; charset=utf-8" }
+          ],
+          "body": "{\n  \"data\": {\n    \"numeroImmatriculation\": \"AB-123-CD\",\n    \"datePremiereImmatriculation\": \"2018-03-15T00:00:00\",\n    \"nomProprietaire\": \"DUPONT\",\n    \"prenom\": \"Jean\",\n    \"adresse\": \"12 RUE DE LA PAIX 75001 PARIS\",\n    \"marqueVehicule\": \"RENAULT\",\n    \"typeVariante\": \"M10RENS3A\",\n    \"denomination\": \"CLIO\",\n    \"numeroVIN\": \"VF1RJA00061234567\",\n    \"typeCarburant\": \"GO\",\n    \"nombreCylindres\": 4,\n    \"couleurVehicule\": \"GRIS\",\n    \"nombrePlaces\": 5,\n    \"poidsTotalCharge\": 1550.0,\n    \"confidenceScore\": 100.0\n  },\n  \"rawText\": \"A: AB-123-CD\\nB: 15/03/2018\\n...\",\n  \"processingTimeMs\": 1234\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string",
+      "description": "Base URL of the CarteGrise OCR Service"
+    }
+  ]
+}

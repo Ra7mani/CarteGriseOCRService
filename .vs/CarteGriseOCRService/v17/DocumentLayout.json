@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\controllers\\cartegrisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\controllers\\cartegrisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\models\\cartegrisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\models\\cartegrisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\services\\imagepreprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\services\\imagepreprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\services\\cartegriseparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\services\\cartegriseparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\services\\azurevisionocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\services\\azurevisionocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\tessdata\\place_traineddata_here.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\tessdata\\place_traineddata_here.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\cartegriseocrservice\\cartegriseocrservice\\cartegriseocrservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{50725B6C-7F6A-4174-AB8D-59A959AAD214}|CarteGriseOCRService\\CarteGriseOCRService.csproj|solutionrelative:cartegriseocrservice\\cartegriseocrservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 427,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImagePreprocessingService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\ImagePreprocessingService.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Services\\ImagePreprocessingService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\ImagePreprocessingService.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Services\\ImagePreprocessingService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwBQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:45:21.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarteGriseParserService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\CarteGriseParserService.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Services\\CarteGriseParserService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\CarteGriseParserService.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Services\\CarteGriseParserService.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:44:03.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AzureVisionOcrService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\AzureVisionOcrService.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Services\\AzureVisionOcrService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\AzureVisionOcrService.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Services\\AzureVisionOcrService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:43:11.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Program.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Program.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Program.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T01:52:54.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CarteGriseOCRService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T01:58:35.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OcrService.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\OcrService.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Services\\OcrService.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Services\\OcrService.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Services\\OcrService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEIAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:45:39.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarteGriseController.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Controllers\\CarteGriseController.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Controllers\\CarteGriseController.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Controllers\\CarteGriseController.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Controllers\\CarteGriseController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAYwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:47:15.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PLACE_TRAINEDDATA_HERE.md",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\tessdata\\PLACE_TRAINEDDATA_HERE.md",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\tessdata\\PLACE_TRAINEDDATA_HERE.md",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\tessdata\\PLACE_TRAINEDDATA_HERE.md",
+              "RelativeToolTip": "CarteGriseOCRService\\tessdata\\PLACE_TRAINEDDATA_HERE.md",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-12T02:21:18.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarteGriseDto.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Models\\CarteGriseDto.cs",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\Models\\CarteGriseDto.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\Models\\CarteGriseDto.cs",
+              "RelativeToolTip": "CarteGriseOCRService\\Models\\CarteGriseDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wCIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:20:26.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarteGriseOCRService.http",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\CarteGriseOCRService.http",
+              "RelativeDocumentMoniker": "CarteGriseOCRService\\CarteGriseOCRService.http",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\CarteGriseOCRService\\CarteGriseOCRService\\CarteGriseOCRService.http",
+              "RelativeToolTip": "CarteGriseOCRService\\CarteGriseOCRService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-12T01:58:27.504Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
